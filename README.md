@@ -1,8 +1,11 @@
 # Micro-Frontend Demo: React Host + Vue 3 Remote
 
-[Micro-Frontend-Architecture (1).pdf](https://github.com/user-attachments/files/24814626/Micro-Frontend-Architecture.1.pdf)
+
 
 A minimal demonstration of Module Federation using Webpack 5, with React as the host application and Vue 3 as the remote micro-frontend.
+
+## PDF 
+[Micro-Frontend-Architecture.pdf](https://github.com/user-attachments/files/24814626/Micro-Frontend-Architecture.1.pdf)
 
 ## 📁 Project Structure
 
